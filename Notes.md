@@ -1,5 +1,6 @@
 ### Task01
-在最后表格的部分，我遵守[HTML coding spec](https://github.com/ecomfe/spec/blob/master/html-style-guide.md#user-content-31-doctype) 的6.1部分推荐的方法
+在最后表格的部分，我遵守[HTML coding spec](https://github.com/ecomfe/spec/blob/master/html-style-guide.md#user-content-31-doctype) 的6.1部分推荐的方法：
+
 `<label><input type="checkbox" name="confirm" value="on"> 我已确认上述条款</label>`
 
 尝试将控件放到`<label></label>`里面：
