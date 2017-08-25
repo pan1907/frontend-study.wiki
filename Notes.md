@@ -1,7 +1,7 @@
 ### Task01
 在最后表格的部分，我遵守[HTML coding spec](https://github.com/ecomfe/spec/blob/master/html-style-guide.md#user-content-31-doctype) 的6.1部分
 
-尝试将控件放到<label></label>里面：
+尝试将控件放到~~~<label></label>~~~里面：
 ~~~
 <label>爱好：
     <input type="checkbox" name="cb1" value="">运动
