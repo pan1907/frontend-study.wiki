@@ -22,7 +22,7 @@
     <input type="checkbox" name="cb2" value="2">科学
     <input type="checkbox" name="cb3" value="3">艺术
 ```
-但是这种方法需要将id加上。
+但是这种方法需要将id加上:
 ```
 <label for="sports">爱好：</label>
     <input type="checkbox" name="cb1" value="1" id="sports">运动
