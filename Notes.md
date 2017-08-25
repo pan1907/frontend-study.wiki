@@ -12,3 +12,13 @@
 </label>
 ```
 结果发现“运动”、“科学”与“艺术”也被label影响到，导致我鼠标点击“科学”或者“艺术”的字符时，“运动”的选项都会被勾选。
+
+换成另外一种方法将控件放到label外面就不会有类似情况：
+```
+<label>爱好：</label>
+    <input type="checkbox" name="cb1" value="">运动
+    <input type="checkbox" name="cb2" value="">科学
+    <input type="checkbox" name="cb3" value="">艺术
+```
+
+**结论：** 对于有多个选项的表单，将控件放进label范围内将会影响到所有的选项，只能放到label外。
