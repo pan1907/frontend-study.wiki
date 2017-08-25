@@ -1,1 +1,11 @@
 ### Task01
+在最后表格的部分，我遵守[HTML coding spec](https://github.com/ecomfe/spec/blob/master/html-style-guide.md#user-content-31-doctype) 的6.1部分
+
+尝试将控件放到<label></label>里面：
+> <label>爱好：
+>     <input type="checkbox" name="cb1" value="">运动
+>     <input type="checkbox" name="cb2" value="">科学
+>     <input type="checkbox" name="cb3" value="">艺术
+> </label>
+
+结果发现“运动”、“科学”与“艺术”也被label影响到，导致我鼠标点击“科学”或者“艺术”的字符时，“运动”的选项都会被勾选。
