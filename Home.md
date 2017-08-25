@@ -1,7 +1,7 @@
 This page organizes the documentation references to the study. 
 
 ### Wiki structure
-* [[Homepage|https://github.com/pan1907/frontend-study/wiki]]
+* <a href="https://github.com/pan1907/frontend-study/wiki" /a>Homepage
 * [Notes]
 
 ### Coding spec
